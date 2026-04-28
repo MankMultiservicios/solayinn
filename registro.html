@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro - SOLAY INN</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <link rel="icon" href="CSS/img/logo negativo.png">
+
+  <link rel="stylesheet" href="CSS/font/flaticon.css">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="querys.css">
+</head>
+
+<body class="reserva registro-page">
+  <header class="site-header">
+    <div class="hero-shell">
+      <div class="top-bar">
+        <a class="brand" href="index.html" aria-label="Solay">
+          <img src="CSS/img/logotipo.png" alt="Solay">
+          <span class="brand-text">HOTEL - SAUNA Y SPA</span>
+        </a>
+
+        <div class="nav-tools" id="site-navigation">
+          <nav class="site-menu" aria-label="Navegación principal">
+            <a class="active" href="index.html" data-i18n="home">Inicio</a>
+            <a href="habitaciones.html" data-i18n="rooms">Habitaciones</a>
+            <a href="eventos.html" data-i18n="events">Eventos</a>
+            <a href="restaurante.html" data-i18n="restaurant">Restaurante</a>
+            <a href="servicios.html" data-i18n="services">Servicios</a>
+          </nav>
+
+          <div class="lang-switcher" data-lang-switcher>
+            <a class="lang-summary dropdown-trigger" href="#!" data-target="lang-dropdown">
+              <span data-lang-current>ES</span>
+              <span class="material-icons">arrow_drop_down</span>
+            </a>
+            <ul id="lang-dropdown" class="dropdown-content lang-menu">
+              <li><button class="lang-option" type="button" data-lang-option="es">Español</button></li>
+              <li><button class="lang-option" type="button" data-lang-option="en">English</button></li>
+            </ul>
+          </div>
+
+          <div class="top-actions">
+            <a class="reservation-link waves-effect waves-light" href="registro.html">
+              <span class="material-icons">account_circle</span>
+              <span data-i18n="reservation">Inicia sesión/Regístrate</span>
+            </a>
+
+            <a class="menu-toggle sidenav-trigger" href="#!" data-target="mobile-nav">
+              <span class="material-icons">menu</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <ul class="sidenav site-sidenav" id="mobile-nav">
+      <li class="sidenav-brand">
+        <a class="brand" href="index.html" aria-label="Solay">
+          <img src="CSS/img/logotipo.png" alt="Solay">
+        </a>
+      </li>
+      <li><a class="active" href="index.html" data-i18n="home">Inicio</a></li>
+      <li><a href="habitaciones.html" data-i18n="rooms">Habitaciones</a></li>
+      <li><a href="eventos.html" data-i18n="events">Eventos</a></li>
+      <li><a href="restaurante.html" data-i18n="restaurant">Restaurante</a></li>
+      <li><a href="servicios.html" data-i18n="services">Servicios</a></li>
+      <li class="divider" tabindex="-1"></li>
+      <li>
+        <a class="sidenav-reservation" href="registro.html">
+          <i class="material-icons" aria-hidden="true">account_circle</i>
+          <span data-i18n="reservation">Inicia sesión/Regístrate</span>
+        </a>
+      </li>
+      <li class="sidenav-language" data-lang-switcher>
+        <div class="sidenav-language-header">
+          <span class="sidenav-label" data-i18n="language">Idioma</span>
+          <span class="sidenav-current" data-lang-current>ES</span>
+        </div>
+        <div class="sidenav-lang-options">
+          <button class="lang-option" type="button" data-lang-option="es">Español</button>
+          <button class="lang-option" type="button" data-lang-option="en">English</button>
+        </div>
+      </li>
+    </ul>
+  </header>
+
+  <main class="register-page-shell">
+    <section class="register-container">
+      <div class="register-form">
+        <h1>Regístrate con nosotros</h1>
+
+        <div class="form-grid">
+          <div class="field full">
+            <label for="full-name">Nombre completo</label>
+            <input id="full-name" type="text" placeholder="Ej: Juan Pérez" required>
+          </div>
+
+          <div class="field">
+            <label for="document-type">Tipo de documento</label>
+            <select id="document-type" class="browser-default" required>
+              <option value="" disabled selected>Selecciona una opción</option>
+              <option value="DNI">DNI</option>
+              <option value="Pasaporte">Pasaporte</option>
+              <option value="Carnet de extranjería">Carnet de extranjería</option>
+              <option value="Cédula de identificación">Cédula de identificación</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="document-number">Número de documento</label>
+            <input id="document-number" type="text" placeholder="Ingresa tu número de documento" required>
+          </div>
+
+          <div class="field full">
+            <label for="email">Correo</label>
+            <input id="email" type="email" placeholder="correo@ejemplo.com">
+          </div>
+
+          <div class="field">
+            <label for="phone">Celular</label>
+            <input id="phone" type="tel" placeholder="+51 999 999 999" required>
+          </div>
+
+          <div class="field">
+            <label for="country">País</label>
+            <input id="country" type="text" placeholder="Perú" required>
+          </div>
+
+          <div class="field full">
+            <label for="password">Contraseña</label>
+            <input id="password" type="password" placeholder="Ingresa tu contraseña" required>
+          </div>
+
+          <div class="field full">
+            <label for="repeat-password">Repetir contraseña</label>
+            <input id="repeat-password" type="password" placeholder="Repite tu contraseña" required>
+          </div>
+        </div>
+
+        <p class="password-warning" id="password-warning">Las contraseñas no coinciden.</p>
+
+        <div class="register-terms">
+          <label>
+            <input type="checkbox" id="life-terms">
+            <span>Estoy de acuerdo con los términos y condiciones del programa Casa Andina Life y su Política de Privacidad.</span>
+          </label>
+
+          <label>
+            <input type="checkbox" id="privacy-ads">
+            <span>He leído y acepto el envío de publicidad y el tratamiento de mis datos para la finalidad opcional detallada en la Política de Privacidad.</span>
+          </label>
+        </div>
+
+        <button class="register-btn" id="register-btn">REGISTRARME</button>
+      </div>
+
+      <aside class="register-image">
+        <img src="CSS/img/fachada.jpg" alt="Fachada de Solay Inn">
+      </aside>
+    </section>
+  </main>
+
+  <a class="whatsapp-float" href="https://wa.me/51994924726" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="flaticon-003-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h6>SÍGUENOS</h6>
+
+          <div class="social">
+            <i class="flaticon-001-facebook"></i>
+            <span>Facebook</span>
+          </div>
+
+          <div class="social">
+            <i class="flaticon-011-instagram"></i>
+            <span>Instagram</span>
+          </div>
+
+          <div class="social">
+            <i class="flaticon-008-youtube"></i>
+            <span>YouTube</span>
+          </div>
+        </div>
+
+        <div class="footer-col center">
+          <h6>SOBRE NOSOTROS</h6>
+          <p>Política de privacidad</p>
+          <p class="book">
+            <i class="material-icons">menu_book</i>
+            Libro de reclamaciones
+          </p>
+        </div>
+
+        <div class="footer-col right">
+          <h6>CONTÁCTANOS</h6>
+          <p>066-636148 / 994 924 726</p>
+          <p>abcd@gmail.com</p>
+          <p>Jr. Los Jasmines 180 - Ayacucho</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Solay Inn. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="https://unpkg.com/i18next@21.6.3/dist/umd/i18next.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

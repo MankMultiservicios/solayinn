@@ -1,0 +1,319 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SOLAY INN</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <link rel="icon" href="CSS/img/logo negativo.png">
+
+  <link rel="stylesheet" href="CSS/font/flaticon.css">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="querys.css">
+</head>
+<body class="rooms">
+  <header class="site-header">
+    <div class="hero-shell">
+      <div class="booking-box">
+        <div class="booking-item">
+          <small>Check-in</small>
+          <input type="text" class="datepicker" id="checkin">
+        </div>
+
+        <div class="booking-item">
+          <small>Check-out</small>
+          <input type="text" class="datepicker" id="checkout">
+        </div>
+
+        <div class="booking-item icon-only">
+          <span>HABITACIÓN</span>
+          <i class="material-icons">hotel</i>
+        </div>
+
+        <div class="booking-item">
+          <span>CÓDIGO PROMO</span>
+          <input type="text" placeholder="">
+        </div>
+
+        <a href="reserva.html" class="booking-btn">RESERVAR</a>
+      </div>
+
+      <div class="top-bar">
+        <a class="brand" href="index.html" aria-label="Solay">
+          <img src="CSS/img/logotipo.png" alt="Solay">
+          <span class="brand-text">HOTEL - SAUNA Y SPA</span>
+        </a>
+        
+        <div class="nav-tools" id="site-navigation">
+    
+          <nav class="site-menu" aria-label="Navegación principal">
+            <a class="active" href="index.html" data-i18n="home">Inicio</a>
+            <a href="habitaciones.html" data-i18n="rooms">Habitaciones</a>
+            <a href="eventos.html" data-i18n="events">Eventos</a>
+            <a href="restaurante.html" data-i18n="restaurant">Restaurante</a>
+            <a href="servicios.html" data-i18n="services">Servicios</a>
+          </nav>
+
+          <div class="lang-switcher" data-lang-switcher>
+            <a class="lang-summary dropdown-trigger" href="#!" data-target="lang-dropdown">
+              <span data-lang-current>ES</span>
+              <span class="material-icons">arrow_drop_down</span>
+            </a>
+            <ul id="lang-dropdown" class="dropdown-content lang-menu">
+              <li><button class="lang-option" type="button" data-lang-option="es">Español</button></li>
+              <li><button class="lang-option" type="button" data-lang-option="en">English</button></li>
+            </ul>
+          </div>
+
+          <div class="top-actions">
+            <a class="reservation-link waves-effect waves-light" href="registro.html">
+              <span class="material-icons">account_circle</span>
+              <span data-i18n="reservation">Inicia sesión/Regístrate</span>
+            </a>
+
+            <a class="menu-toggle sidenav-trigger" href="#!" data-target="mobile-nav">
+              <span class="material-icons">menu</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+      <ul class="sidenav site-sidenav" id="mobile-nav">
+        <li class="sidenav-brand">
+          <a class="brand" href="index.html" aria-label="Solay">
+            <img src="CSS/img/logotipo.png" alt="Solay">
+          </a>
+        </li>
+        <li><a class="active" href="index.html" data-i18n="home">Inicio</a></li>
+        <li><a href="habitaciones.html" data-i18n="rooms">Habitaciones</a></li>
+        <li><a href="eventos.html" data-i18n="events">Eventos</a></li>
+        <li><a href="restaurante.html" data-i18n="restaurant">Restaurante</a></li>
+        <li><a href="servicios.html" data-i18n="services">Servicios</a></li>
+        <li class="divider" tabindex="-1"></li>
+        <li>
+          <a class="sidenav-reservation" href="registro.html">
+            <i class="material-icons" aria-hidden="true">account_circle</i>
+            <span data-i18n="reservation">Inicia sesión/Regístrate</span>
+          </a>
+        </li>
+        <li class="sidenav-language" data-lang-switcher>
+          <div class="sidenav-language-header">
+            <span class="sidenav-label" data-i18n="language">Idioma</span>
+            <span class="sidenav-current" data-lang-current>ES</span>
+          </div>
+          <div class="sidenav-lang-options">
+            <button class="lang-option" type="button" data-lang-option="es">Español</button>
+            <button class="lang-option" type="button" data-lang-option="en">English</button>
+          </div>
+        </li>
+      </ul>
+    
+  </header>
+
+<section class="rooms-hero">
+  <div class="rooms-overlay"></div>
+</section>
+
+<main class="rooms-page">
+
+  <h1 class="rooms-title">HABITACIONES</h1>
+
+  <section class="rooms-layout">
+
+    <!-- FILTROS IZQUIERDA -->
+    <aside class="rooms-filters">
+
+      <div class="filter-box">
+        <div class="filter-header">
+          <span>TIPO DE HABITACIÓN</span>
+          <i class="material-icons">expand_more</i>
+        </div>
+
+        <div class="filter-options">
+          <label><input type="radio" name="room"> Habitación simple</label>
+          <label><input type="radio" name="room"> Habitación matrimonial</label>
+          <label><input type="radio" name="room"> Habitación doble</label>
+          <label><input type="radio" name="room"> Habitación triple</label>
+        </div>
+      </div>
+
+      <div class="filter-box">
+
+        <div class="filter-header">
+          <span>SERVICIOS</span>
+          <i class="material-icons">expand_more</i>
+        </div>
+
+        <div class="filter-options">
+          <label><input type="checkbox"> Aire acondicionado</label>
+          <label><input type="checkbox"> Gimnasio</label>
+          <label><input type="checkbox"> Caja fuerte</label>
+          <label><input type="checkbox"> Estacionamiento</label>
+          <label><input type="checkbox"> WiFi</label>
+          <label><input type="checkbox"> Desayuno incluido</label>
+          <label><input type="checkbox"> Room service</label>
+        </div>
+
+      </div>
+
+    </aside>
+
+    <!-- CARDS DERECHA -->
+    <section class="rooms-grid">
+
+      <!-- CARD 1 -->
+      <div class="room-card">
+        <img src="CSS/img/habitacion simple.jpg">
+
+        <div class="room-content">
+          <h2>Habitación estándar simple</h2>
+
+          <div class="room-info">
+            <span><i class="material-icons">person</i> 2 personas</span>
+            <span><i class="material-icons">square_foot</i> 25 m²</span>
+          </div>
+
+          <p>
+            Las habitaciones con cama grande de Hotel Solay Inn te abren las puertas de un alojamiento a medida, con 25 m² de superficie pensada para el descanso.
+          </p>
+
+          <a href="reserva.html?room=simple&people=2&size=25" class="booking-btn">RESERVAR AHORA</a>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="room-card">
+        <img src="CSS/img/habitacion doble.jpg">
+
+        <div class="room-content">
+          <h2>Habitación doble estándar</h2>
+
+          <div class="room-info">
+            <span><i class="material-icons">person</i> 3 personas</span>
+            <span><i class="material-icons">square_foot</i> 30 m²</span>
+          </div>
+
+          <p>
+            Las Habitaciones dobles del Hotel Solay Inn son las más recomendables para los huéspedes que buscan intimidad, descanso y espacio en igual medida.
+          </p>
+
+          <a href="reserva.html?room=doble&people=3&size=30" class="booking-btn">RESERVAR AHORA</a>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="room-card">
+        <img src="CSS/img/habitacion triple.jpg">
+
+        <div class="room-content">
+          <h2>Habitación triple estándar</h2>
+
+          <div class="room-info">
+            <span><i class="material-icons">person</i> 4 personas</span>
+            <span><i class="material-icons">square_foot</i> 40 m²</span>
+          </div>
+
+          <p>
+            Las Habitaciones triples del Hotel Solay Inn aúnan comodidad y descanso, servicios de categoría 5 estrellas y espacios versátiles adaptables a cada tipo de huésped.
+          </p>
+
+          <a href="reserva.html?room=triple&people=4&size=40" class="booking-btn">RESERVAR AHORA</a>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="room-card">
+        <img src="CSS/img/habitacion matrimonial.jpg">
+
+        <div class="room-content">
+          <h2>Suite cama king</h2>
+
+          <div class="room-info">
+            <span><i class="material-icons">person</i> 2 personas</span>
+            <span><i class="material-icons">square_foot</i> 88 m²</span>
+          </div>
+
+          <p>
+            Las suites del Hotel Solay Inn son el espacio de descanso más exclusivo del hotel. Incluyen jacuzzi, sauna, minibar y vista premium.
+          </p>
+
+          <a href="reserva.html?room=suite&people=2&size=88" class="booking-btn">RESERVAR AHORA</a>
+        </div>
+      </div>
+
+    </section>
+
+  </section>
+</main>  
+
+  <a class="whatsapp-float" href="https://wa.me/51994924726" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="flaticon-003-whatsapp" aria-hidden="true"></i>
+  </a>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="main.js"></script>
+
+<section class="section location-section"><div class="container center"><h4 class="location-title">UBICACION</h4><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3884.9969236264074!2d-74.21707892534072!3d-13.16259376367822!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9112875e29c1a3e1%3A0xac6130d223db5c72!2sSolay%20Inn%20Hotel%20Business%20%26%20Spa!5e0!3m2!1ses!2spe!4v1776240999107!5m2!1ses!2spe" loading="lazy" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></section>
+
+<footer class="site-footer">
+
+  <!-- FRANJA DORADA -->
+  <div class="footer-top">
+    <div class="footer-container">
+
+      <!-- IZQUIERDA -->
+      <div class="footer-col">
+        <h6>SÍGUENOS</h6>
+
+        <div class="social">
+          <i class="flaticon-001-facebook"></i>
+          <span>Facebook</span>
+        </div>
+
+        <div class="social">
+          <i class="flaticon-011-instagram"></i>
+          <span>Instagram</span>
+        </div>
+
+        <div class="social">
+          <i class="flaticon-008-youtube"></i>
+          <span>YouTube</span>
+        </div>
+      </div>
+
+      <!-- CENTRO -->
+      <div class="footer-col center">
+        <h6>SOBRE NOSOTROS</h6>
+        <p>Política de privacidad</p>
+        <p class="book">
+          <i class="material-icons">menu_book</i>
+          Libro de reclamaciones
+        </p>
+      </div>
+
+      <!-- DERECHA -->
+      <div class="footer-col right">
+        <h6>CONTÁCTANOS</h6>
+        <p>066-636148 / 994 924 726</p>
+        <p>abcd@gmail.com</p>
+        <p>Jr. Los Jasmines 180 - Ayacucho</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FRANJA NEGRA -->
+  <div class="footer-bottom">
+    <p>
+      © 2026 Solay Inn. Todos los derechos reservados.
+    </p>
+  </div>
+
+</footer>
+
+</body>
+</html>

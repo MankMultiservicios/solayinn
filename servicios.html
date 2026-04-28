@@ -1,0 +1,189 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SOLAY INN</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <link rel="icon" href="CSS/img/logo negativo.png">
+
+  <link rel="stylesheet" href="CSS/font/flaticon.css">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="querys.css">
+</head>
+<body class="home">
+  <header class="site-header">
+    <div class="hero-shell">
+      <div class="booking-box">
+        <div class="booking-item">
+          <small>Check-in</small>
+          <input type="text" class="datepicker" id="checkin">
+        </div>
+
+        <div class="booking-item">
+          <small>Check-out</small>
+          <input type="text" class="datepicker" id="checkout">
+        </div>
+
+        <div class="booking-item icon-only">
+          <span>HABITACIÓN</span>
+          <i class="material-icons">hotel</i>
+        </div>
+
+        <div class="booking-item">
+          <span>CÓDIGO PROMO</span>
+          <input type="text" placeholder="">
+        </div>
+
+        <a href="./reserva.html?test=1" class="booking-btn">RESERVAR</a>
+      </div>
+
+      <div class="top-bar">
+        <a class="brand" href="index.html" aria-label="Solay">
+          <img src="CSS/img/logotipo.png" alt="Solay">
+          <span class="brand-text">HOTEL - SAUNA Y SPA</span>
+        </a>
+        
+        <div class="nav-tools" id="site-navigation">
+    
+          <nav class="site-menu" aria-label="Navegación principal">
+            <a class="active" href="index.html" data-i18n="home">Inicio</a>
+            <a href="habitaciones.html" data-i18n="rooms">Habitaciones</a>
+            <a href="eventos.html" data-i18n="events">Eventos</a>
+            <a href="restaurante.html" data-i18n="restaurant">Restaurante</a>
+            <a href="servicios.html" data-i18n="services">Servicios</a>
+          </nav>
+
+          <div class="lang-switcher" data-lang-switcher>
+            <a class="lang-summary dropdown-trigger" href="#!" data-target="lang-dropdown">
+              <span data-lang-current>ES</span>
+              <span class="material-icons">arrow_drop_down</span>
+            </a>
+            <ul id="lang-dropdown" class="dropdown-content lang-menu">
+              <li><button class="lang-option" type="button" data-lang-option="es">Español</button></li>
+              <li><button class="lang-option" type="button" data-lang-option="en">English</button></li>
+            </ul>
+          </div>
+
+          <div class="top-actions">
+            <a class="reservation-link waves-effect waves-light" href="registro.html">
+              <span class="material-icons">account_circle</span>
+              <span data-i18n="reservation">Inicia sesión/Regístrate</span>
+            </a>
+
+            <a class="menu-toggle sidenav-trigger" href="#!" data-target="mobile-nav">
+              <span class="material-icons">menu</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+      <ul class="sidenav site-sidenav" id="mobile-nav">
+        <li class="sidenav-brand">
+          <a class="brand" href="index.html" aria-label="Solay">
+            <img src="CSS/img/logotipo.png" alt="Solay">
+          </a>
+        </li>
+        <li><a class="active" href="index.html" data-i18n="home">Inicio</a></li>
+        <li><a href="habitaciones.html" data-i18n="rooms">Habitaciones</a></li>
+        <li><a href="eventos.html" data-i18n="events">Eventos</a></li>
+        <li><a href="restaurante.html" data-i18n="restaurant">Restaurante</a></li>
+        <li><a href="servicios.html" data-i18n="services">Servicios</a></li>
+        <li class="divider" tabindex="-1"></li>
+        <li>
+          <a class="sidenav-reservation" href="registro.html">
+            <i class="material-icons" aria-hidden="true">account_circle</i>
+            <span data-i18n="reservation">Inicia sesión/Regístrate</span>
+          </a>
+        </li>
+        <li class="sidenav-language" data-lang-switcher>
+          <div class="sidenav-language-header">
+            <span class="sidenav-label" data-i18n="language">Idioma</span>
+            <span class="sidenav-current" data-lang-current>ES</span>
+          </div>
+          <div class="sidenav-lang-options">
+            <button class="lang-option" type="button" data-lang-option="es">Español</button>
+            <button class="lang-option" type="button" data-lang-option="en">English</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="page-spacer"></main>
+
+  <a class="whatsapp-float" href="https://wa.me/51994924726" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="flaticon-003-whatsapp" aria-hidden="true"></i>
+  </a>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="main.js"></script>
+
+
+
+  
+
+<footer class="site-footer">
+
+  <!-- FRANJA DORADA -->
+  <div class="footer-top">
+    <div class="footer-container">
+
+      <!-- IZQUIERDA -->
+      <div class="footer-col">
+        <h6>SÍGUENOS</h6>
+
+        <div class="social">
+          <i class="flaticon-001-facebook"></i>
+          <span>Facebook</span>
+        </div>
+
+        <div class="social">
+          <i class="flaticon-011-instagram"></i>
+          <span>Instagram</span>
+        </div>
+
+        <div class="social">
+          <i class="flaticon-008-youtube"></i>
+          <span>YouTube</span>
+        </div>
+      </div>
+
+      <!-- CENTRO -->
+      <div class="footer-col center">
+        <h6>SOBRE NOSOTROS</h6>
+        <p>Política de privacidad</p>
+        <p class="book">
+          <i class="material-icons">menu_book</i>
+          Libro de reclamaciones
+        </p>
+      </div>
+
+      <!-- DERECHA -->
+      <div class="footer-col right">
+        <h6>CONTÁCTANOS</h6>
+        <p>066-636148 / 994 924 726</p>
+        <p>abcd@gmail.com</p>
+        <p>Jr. Los Jasmines 180 - Ayacucho</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FRANJA NEGRA -->
+  <div class="footer-bottom">
+    <p>
+      © 2026 Solay Inn. Todos los derechos reservados.
+    </p>
+  </div>
+
+</footer>
+
+<script src="https://unpkg.com/i18next@21.6.3/dist/umd/i18next.min.js"></script>
+
+</body>
+</html>

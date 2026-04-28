@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SOLAY INN</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <link rel="icon" href="CSS/img/logo negativo.png">
+
+  <link rel="stylesheet" href="CSS/font/flaticon.css">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="querys.css">
+</head>
+
+<body class="reserva">
+  <header class="site-header">
+    <div class="hero-shell">
+      <div class="top-bar">
+        <a class="brand" href="index.html" aria-label="Solay">
+          <img src="CSS/img/logotipo.png" alt="Solay">
+          <span class="brand-text">HOTEL - SAUNA Y SPA</span>
+        </a>
+        
+        <div class="nav-tools" id="site-navigation">
+          <nav class="site-menu" aria-label="Navegación principal">
+            <a class="active" href="index.html" data-i18n="home">Inicio</a>
+            <a href="habitaciones.html" data-i18n="rooms">Habitaciones</a>
+            <a href="eventos.html" data-i18n="events">Eventos</a>
+            <a href="restaurante.html" data-i18n="restaurant">Restaurante</a>
+            <a href="servicios.html" data-i18n="services">Servicios</a>
+          </nav>
+
+          <div class="lang-switcher" data-lang-switcher>
+            <a class="lang-summary dropdown-trigger" href="#!" data-target="lang-dropdown">
+              <span data-lang-current>ES</span>
+              <span class="material-icons">arrow_drop_down</span>
+            </a>
+            <ul id="lang-dropdown" class="dropdown-content lang-menu">
+              <li><button class="lang-option" type="button" data-lang-option="es">Español</button></li>
+              <li><button class="lang-option" type="button" data-lang-option="en">English</button></li>
+            </ul>
+          </div>
+
+          <div class="top-actions">
+            <a class="reservation-link waves-effect waves-light" href="registro.html">
+              <span class="material-icons">account_circle</span>
+              <span data-i18n="reservation">Inicia sesión/Regístrate</span>
+            </a>
+
+            <a class="menu-toggle sidenav-trigger" href="#!" data-target="mobile-nav">
+              <span class="material-icons">menu</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <ul class="sidenav site-sidenav" id="mobile-nav">
+      <li class="sidenav-brand">
+        <a class="brand" href="index.html" aria-label="Solay">
+          <img src="CSS/img/logotipo.png" alt="Solay">
+        </a>
+      </li>
+      <li><a class="active" href="index.html" data-i18n="home">Inicio</a></li>
+      <li><a href="habitaciones.html" data-i18n="rooms">Habitaciones</a></li>
+      <li><a href="eventos.html" data-i18n="events">Eventos</a></li>
+      <li><a href="restaurante.html" data-i18n="restaurant">Restaurante</a></li>
+      <li><a href="servicios.html" data-i18n="services">Servicios</a></li>
+      <li class="divider" tabindex="-1"></li>
+      <li>
+        <a class="sidenav-reservation" href="contacto.html">
+          <i class="material-icons" aria-hidden="true">account_circle</i>
+          <span data-i18n="reservation">Inicia sesión/Regístrate</span>
+        </a>
+      </li>
+      <li class="sidenav-language" data-lang-switcher>
+        <div class="sidenav-language-header">
+          <span class="sidenav-label" data-i18n="language">Idioma</span>
+          <span class="sidenav-current" data-lang-current>ES</span>
+        </div>
+        <div class="sidenav-lang-options">
+          <button class="lang-option" type="button" data-lang-option="es">Español</button>
+          <button class="lang-option" type="button" data-lang-option="en">English</button>
+        </div>
+      </li>
+    </ul>
+  </header>
+
+  <main class="reservation-page">
+    <section class="reservation-container">
+
+      <div class="reservation-form">
+        <h1>Completa tu reserva</h1>
+
+      <div class="form-grid">
+        <div class="field">
+            <label>Check-in</label>
+            <input id="checkin" type="text" class="datepicker" required>
+        </div>
+
+      <div class="field">
+        <label>Check-out</label>
+        <input id="checkout" type="text" class="datepicker" required>
+      </div>
+
+      <div class="field">
+        <label>Habitación</label>
+        <select id="room" class="browser-default" required>
+            <option value="" disabled selected>Selecciona habitación</option>
+            <option value="simple" data-max="2">Habitación simple</option>
+            <option value="doble" data-max="3">Habitación doble</option>
+            <option value="matrimonial" data-max="2">Habitación matrimonial</option>
+            <option value="triple" data-max="4">Habitación triple</option>
+            <option value="suite" data-max="2">Suite cama king</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Huéspedes</label>
+        <input id="people" type="number" readonly>
+      </div>
+
+      <div class="field full">
+        <label>Nombre completo</label>
+        <input id="full-name" type="text" placeholder="Ej: Juan Pérez" required>
+      </div>
+
+      <div class="field full">
+        <label>Email</label>
+        <input id="email" type="email" placeholder="correo@ejemplo.com">
+      </div>
+
+      <div class="field">
+        <label>Celular</label>
+        <input id="phone" type="tel" placeholder="+51 999 999 999" required>
+      </div>
+
+      <div class="field">
+        <label>País</label>
+        <input id="country" type="text" placeholder="Perú">
+      </div>
+    </div>
+
+    <div class="field full">
+        <label>Comentarios</label>
+        <textarea id="comments" placeholder="Escribe algún detalle adicional..."></textarea>
+    </div>
+
+    <div class="terms">
+        <label>
+            <input type="checkbox">
+            <span>Utilizar la misma dirección como información de contacto</span>
+        </label>
+
+        <label>
+            <input type="checkbox">
+            <span>He leído y acepto el envío de publicidad y tratamiento de datos</span>
+        </label>
+
+        <label>
+            <input id="accept-terms" type="checkbox" required>
+            <span>He leído y acepto los Términos y condiciones y Política de privacidad</span>
+        </label>
+
+        <p class="warning" id="terms-warning">
+        Debes aceptar los Términos y condiciones para continuar.
+        </p>
+    </div>
+
+    <button class="reserve-btn" id="send-reservation">CONFIRMAR RESERVA</button>
+    </div>
+
+    <aside class="reservation-summary">
+
+  <div class="summary-card">
+    <h2 class="summary-title">Resumen de tu reserva</h2>
+
+    <div class="summary-head">
+      <p class="hotel-name">
+        HOTEL SOLAY INN
+        <span class="hotel-stars">★★★★</span>
+      </p>
+    </div>
+
+    <p><strong>Habitación:</strong> <span id="sum-room">--</span></p>
+    <p><strong>Huéspedes:</strong> <span id="sum-people">--</span></p>
+    <p><strong>Check-in:</strong> <span id="sum-checkin">--</span></p>
+    <p><strong>Check-out:</strong> <span id="sum-checkout">--</span></p>
+
+    <hr>
+
+    <p class="price">
+      Total estimado: <strong>S/ 0.00</strong>
+    </p>
+  </div>
+
+  <div class="summary-terms">
+    <h3>Términos y condiciones</h3>
+    <p><strong>Política de Cancelación.</strong> Podrá cancelarse o modificarse la reserva hasta el día anterior a la fecha de llegada, sin ningún costo y sin que el hotel efectúe cargo alguno. La modificación estará sujeta a disponibilidad.</p>
+    <p><strong>Política de No Show.</strong> Si no se presenta o no se utilizan los servicios reservados, el Hotel retendrá el depósito o anticipo que se haya recibido hasta por un valor equivalente al de la primera noche de la reservación.</p>
+    <p><strong>Política de exoneración de impuestos.</strong>De conformidad con la legislación fiscal del país, los ciudadanos peruanos (y los extranjeros que permanezcan más de 59 días en Perú) están obligados a abonar un suplemento del 18% en concepto de IVA.</p>
+    <p>Para quedar exentos del pago de este suplemento del 18% en concepto de IVA, los huéspedes deberán presentar una copia de la tarjeta de inmigración y del pasaporte. Es imprescindible presentar ambos documentos para poder acogerse a la exención del pago. De no hacerlo, los huéspedes deberán abonar el suplemento indicado.</p>
+    <p>Los huéspedes extranjeros en estancia de negocios que soliciten una factura impresa también deberán abonar este suplemento del 18%, independientemente de la duración de su estancia en Perú.</p>
+    <p>Las reservas para 5 o más habitaciones pueden estar sujetas a condiciones especiales. El establecimiento se pondrá en contacto con los huéspedes para facilitarles más información.</p>
+    <p>Los huéspedes deberán mostrar un documento de identidad válido y una tarjeta de crédito al realizar el registro de entrada. Ten en cuenta que todas las peticiones especiales están sujetas a disponibilidad y pueden comportar suplementos.</p>
+    <p>Las personas menores de 18 años solo pueden alojarse si van acompañadas de alguno de sus progenitores o tutores legales.</p>
+  </div>
+
+</aside>
+
+    </section>
+  </main>
+
+  <a class="whatsapp-float" href="https://wa.me/51994924726" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="flaticon-003-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <section class="section location-section">
+    <div class="container center">
+    <h4 class="location-title">UBICACION</h4>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3884.9969236264074!2d-74.21707892534072!3d-13.16259376367822!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9112875e29c1a3e1%3A0xac6130d223db5c72!2sSolay%20Inn%20Hotel%20Business%20%26%20Spa!5e0!3m2!1ses!2spe!4v1776240999107!5m2!1ses!2spe" loading="lazy" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-container">
+
+        <div class="footer-col">
+          <h6>SÍGUENOS</h6>
+
+          <div class="social">
+            <i class="flaticon-001-facebook"></i>
+            <span>Facebook</span>
+          </div>
+
+          <div class="social">
+            <i class="flaticon-011-instagram"></i>
+            <span>Instagram</span>
+          </div>
+
+          <div class="social">
+            <i class="flaticon-008-youtube"></i>
+            <span>YouTube</span>
+          </div>
+        </div>
+
+        <div class="footer-col center">
+          <h6>SOBRE NOSOTROS</h6>
+          <p>Política de privacidad</p>
+          <p class="book">
+            <i class="material-icons">menu_book</i>
+            Libro de reclamaciones
+          </p>
+        </div>
+
+        <div class="footer-col right">
+          <h6>CONTÁCTANOS</h6>
+          <p>066-636148 / 994 924 726</p>
+          <p>abcd@gmail.com</p>
+          <p>Jr. Los Jasmines 180 - Ayacucho</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Solay Inn. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="https://unpkg.com/i18next@21.6.3/dist/umd/i18next.min.js"></script>
+  <script src="main.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const params = new URLSearchParams(window.location.search);
+
+  const checkin = params.get("checkin");
+  const checkout = params.get("checkout");
+  const room = params.get("room");
+  const people = params.get("people");
+
+  const checkinInput = document.getElementById("checkin");
+  const checkoutInput = document.getElementById("checkout");
+  const roomInput = document.getElementById("room");
+  const peopleInput = document.getElementById("people");
+
+  const sumCheckin = document.getElementById("sum-checkin");
+  const sumCheckout = document.getElementById("sum-checkout");
+  const sumRoom = document.getElementById("sum-room");
+  const sumPeople = document.getElementById("sum-people");
+
+  const acceptTerms = document.getElementById("accept-terms");
+  const termsWarning = document.getElementById("terms-warning");
+  const sendBtn = document.getElementById("send-reservation");
+
+  const fullName = document.getElementById("full-name");
+  const email = document.getElementById("email");
+  const phone = document.getElementById("phone");
+  const country = document.getElementById("country");
+
+  const roomData = {
+    simple: { name: "Habitación simple", people: 2 },
+    doble: { name: "Habitación doble", people: 3 },
+    matrimonial: { name: "Habitación matrimonial", people: 2 },
+    triple: { name: "Habitación triple", people: 4 },
+    suite: { name: "Suite cama king", people: 2 }
+  };
+
+  if (checkinInput) checkinInput.value = checkin || "";
+  if (checkoutInput) checkoutInput.value = checkout || "";
+
+  if (roomInput && room) {
+    roomInput.value = room;
+  }
+
+  function updateSummary() {
+    const selectedRoom = roomInput ? roomInput.value : "";
+    const roomInfo = roomData[selectedRoom];
+
+    if (peopleInput && roomInfo) {
+      peopleInput.value = roomInfo.people;
+    } else if (peopleInput && people) {
+      peopleInput.value = people;
+    }
+
+    if (sumRoom) {
+      sumRoom.textContent = roomInfo ? roomInfo.name : "--";
+    }
+
+    if (sumPeople) {
+      sumPeople.textContent = roomInfo ? roomInfo.people : (people || "--");
+    }
+
+    if (sumCheckin) {
+      sumCheckin.textContent = checkinInput && checkinInput.value ? checkinInput.value : "--";
+    }
+
+    if (sumCheckout) {
+      sumCheckout.textContent = checkoutInput && checkoutInput.value ? checkoutInput.value : "--";
+    }
+  }
+
+  updateSummary();
+
+  if (roomInput) {
+    roomInput.addEventListener("change", updateSummary);
+  }
+
+  if (checkinInput) {
+    checkinInput.addEventListener("input", updateSummary);
+  }
+
+  if (checkoutInput) {
+    checkoutInput.addEventListener("input", updateSummary);
+  }
+
+  if (acceptTerms) {
+    acceptTerms.addEventListener("change", () => {
+      if (acceptTerms.checked) {
+        termsWarning.classList.remove("show");
+      }
+    });
+  }
+
+  if (sendBtn) {
+    sendBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+
+      if (!acceptTerms.checked) {
+        termsWarning.classList.add("show");
+        return;
+      }
+
+      const selectedRoom = roomInput ? roomInput.value : "";
+      const roomInfo = roomData[selectedRoom];
+
+      const message = `Hola, quiero confirmar una reserva en HOTEL SOLAY INN.
+
+Nombre completo: ${fullName?.value || ""}
+Email: ${email?.value || ""}
+Celular: ${phone?.value || ""}
+País: ${country?.value || ""}
+
+Habitación: ${roomInfo ? roomInfo.name : "--"}
+Huéspedes: ${roomInfo ? roomInfo.people : "--"}
+Check-in: ${checkinInput?.value || "--"}
+Check-out: ${checkoutInput?.value || "--"}
+
+He leído y acepto los términos y condiciones.`;
+
+      const whatsappURL = `https://wa.me/51994924726?text=${encodeURIComponent(message)}`;
+      window.open(whatsappURL, "_blank");
+  }
+});
+</script>
+
+</body>
+</html>
